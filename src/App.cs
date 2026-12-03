@@ -20,8 +20,8 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("Pulso")]
 [assembly: AssemblyProduct("Pulso")]
 [assembly: AssemblyCompany("DevStack")]
-[assembly: AssemblyVersion("2.0.0.0")]
-[assembly: AssemblyFileVersion("2.0.0.0")]
+[assembly: AssemblyVersion("2.0.1.0")]
+[assembly: AssemblyFileVersion("2.0.1.0")]
 
 namespace Pulso
 {
@@ -59,6 +59,7 @@ namespace Pulso
             W = w;
             WindowChrome.SetWindowChrome(w, new WindowChrome { CaptionHeight = 40, ResizeBorderThickness = new Thickness(0), GlassFrameThickness = new Thickness(0, 0, 0, 1), CornerRadius = new CornerRadius(0), UseAeroCaptionButtons = false });
             foreach (var n in new[] { "BtnMin", "BtnFechar" }) WindowChrome.SetIsHitTestVisibleInChrome(F<Button>(n), true);
+            F<TextBlock>("Versao").Text = "v" + Updater.Atual.ToString(3);
             F<Button>("BtnMin").Click += delegate { w.WindowState = WindowState.Minimized; };
             F<Button>("BtnFechar").Click += delegate { w.Close(); };
             w.SourceInitialized += delegate

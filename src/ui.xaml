@@ -199,6 +199,7 @@
           <Path Data="{StaticResource Pulse}" Stroke="#D4FF3A" StrokeThickness="16" StrokeLineJoin="Miter"/>
         </Viewbox>
         <TextBlock Text="PULSO" FontFamily="{StaticResource Display}" FontWeight="SemiBold" FontSize="13"/>
+        <TextBlock x:Name="Versao" Margin="10,1,0,0" FontFamily="{StaticResource Mono}" FontSize="11" Foreground="#5C635D"/>
       </StackPanel>
       <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
         <Button x:Name="BtnMin" Style="{StaticResource Cap}" ToolTip="Minimizar">
